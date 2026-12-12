@@ -50,7 +50,7 @@ function sort_heading(string $label, string $key, string $currentSort, string $c
 
 page_start('Students');
 ?>
-<h1>Students</h1>
+<h1>Student Directory</h1>
 
 <form method="get" role="search">
   <label for="q">Search by name or email</label>
